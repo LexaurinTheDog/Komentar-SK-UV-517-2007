@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Zdrojový konsolidovaný text neobsahuje doslovné ustanovenie o účinnosti (posledná dostupná časť textu končí zrušovacím ustanovením § 62); presný dátum nadobudnutia účinnosti preto nie je v komentári uvádzaný ako overené doslovné znenie — čitateľ by ho mal overiť priamo na slov-lex.sk. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Zdrojový konsolidovaný text neobsahuje doslovné ustanovenie o účinnosti (posledná dostupná časť textu končí zrušovacím ustanovením § 62); presný dátum nadobudnutia účinnosti preto nie je v komentári uvádzaný ako overené doslovné znenie — čitateľ by ho mal overiť priamo na slov-lex.sk. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 

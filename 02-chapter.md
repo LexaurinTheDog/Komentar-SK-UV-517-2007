@@ -206,7 +206,7 @@ Toto rozsiahle procesné ustanovenie podrobne rozvíja priebeh výmazového kona
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [5Shk/1/2024](https://obcan.justice.sk/content/public/item/7887b3b3-838a-4d69-baba-ea636d5f629a) — 29. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Shk-1-2024.md)
-  > „Správny súd v predmetnej veci preskúmaval konanie o výmaze úžitkového vzoru na návrh tretej osoby (sťažovateľa). Vychádzajúc z § 45 ods. 1 a § 52 ods. 1 a 2 zákona č. 517/2007 Z. z. … kasačný súd sa stotožňuje s právnym záverom správneho súdu, že v preskúmavanom type konania dôkazné bremeno na spochybnení splnenia podmienok zápisu úžitkového vzoru spočíva výlučne len na sťažovateľovi.“
+  > „Správny súd v predmetnej veci preskúmaval konanie o výmaze úžitkového vzoru na návrh tretej osoby (sťažovateľa). Vychádzajúc z § 45 ods. 1 a § 52 ods. 1 a 2 zákona č. 517/2007 Z. z., kasačný súd sa stotožňuje s právnym záverom správneho súdu, že v preskúmavanom type konania dôkazné bremeno na spochybnení splnenia podmienok zápisu úžitkového vzoru spočíva výlučne len na sťažovateľovi.“
   >
   > „Je preto na navrhovateľovi výmazu, aby preukázal, že riešenie nie je spôsobilé ochrany dotknutými právnymi predpismi.“
 
@@ -338,7 +338,7 @@ Ustanovenie upravuje dôkazný režim uplatňovaný v sporových typoch konania 
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [5Shk/1/2024](https://obcan.justice.sk/content/public/item/7887b3b3-838a-4d69-baba-ea636d5f629a) — 29. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Shk-1-2024.md)
-  > „Vychádzajúc z § 45 ods. 1 a § 52 ods. 1 a 2 zákona č. 517/2007 Z. z. … kasačný súd sa stotožňuje s právnym záverom správneho súdu, že v preskúmavanom type konania dôkazné bremeno na spochybnení splnenia podmienok zápisu úžitkového vzoru spočíva výlučne len na sťažovateľovi. Príslušný správny orgán v danom konaní nie je povinný zisťovať skutočný stav veci, ale rozhoduje len na základe takého skutkového stavu, ktorý bol zistený z vykonaných dôkazov predložených alebo navrhnutých účastníkmi konania (obdobne rozsudok Najvyššieho správneho súdu SR sp. zn. 5Spv/2/2020 zo dňa 30. januára 2023). Je preto na navrhovateľovi výmazu, aby preukázal, že riešenie nie je spôsobilé ochrany dotknutými právnymi predpismi.“
+  > „Vychádzajúc z § 45 ods. 1 a § 52 ods. 1 a 2 zákona č. 517/2007 Z. z., kasačný súd sa stotožňuje s právnym záverom správneho súdu, že v preskúmavanom type konania dôkazné bremeno na spochybnení splnenia podmienok zápisu úžitkového vzoru spočíva výlučne len na sťažovateľovi. Príslušný správny orgán v danom konaní nie je povinný zisťovať skutočný stav veci, ale rozhoduje len na základe takého skutkového stavu, ktorý bol zistený z vykonaných dôkazov predložených alebo navrhnutých účastníkmi konania (obdobne rozsudok Najvyššieho správneho súdu SR sp. zn. 5Spv/2/2020 zo dňa 30. januára 2023). Je preto na navrhovateľovi výmazu, aby preukázal, že riešenie nie je spôsobilé ochrany dotknutými právnymi predpismi.“
 
 ### § 53
 
@@ -364,7 +364,7 @@ Rozklad je riadnym opravným prostriedkom proti rozhodnutiam úradu vo veciach p
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [5Shk/1/2024](https://obcan.justice.sk/content/public/item/7887b3b3-838a-4d69-baba-ea636d5f629a) — 29. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Shk-1-2024.md)
-  > „Obdobne je pri prieskume prvostupňového rozhodnutia limitovaný aj žalovaný, keďže je pri rozhodovaní o rozklade viazaný jeho rozsahom. V rozkladovom konaní sa tak uplatňuje (mimo výnimiek upravených v § 53 ods. 2 písm. a) a b) zákona č. 517/2007 Z. z. … koncentračná zásada, v zmysle ktorej žalovaný nemôže preskúmavať napadnuté prvostupňové rozhodnutie a jeho odôvodnenie nad rámec dôvodov uplatnených v podanom rozklade. Kasačný súd sa vzhľadom na znenie ustanovenia § 53 ods. 2 a § 58 ods. 5 zákona č. 517/2007 Z. z. stotožňuje s názorom správneho súdu, že žalovaný nemohol postupovať ani podľa § 59 ods. 1 Správneho poriadku, podľa ktorého odvolací orgán preskúma napadnuté rozhodnutie v celom rozsahu.“
+  > „Obdobne je pri prieskume prvostupňového rozhodnutia limitovaný aj žalovaný, keďže je pri rozhodovaní o rozklade viazaný jeho rozsahom. V rozkladovom konaní sa tak uplatňuje (mimo výnimiek upravených v § 53 ods. 2 písm. a) a b) zákona č. 517/2007 Z. z.) koncentračná zásada, v zmysle ktorej žalovaný nemôže preskúmavať napadnuté prvostupňové rozhodnutie a jeho odôvodnenie nad rámec dôvodov uplatnených v podanom rozklade. Kasačný súd sa vzhľadom na znenie ustanovenia § 53 ods. 2 a § 58 ods. 5 zákona č. 517/2007 Z. z. stotožňuje s názorom správneho súdu, že žalovaný nemohol postupovať ani podľa § 59 ods. 1 Správneho poriadku, podľa ktorého odvolací orgán preskúma napadnuté rozhodnutie v celom rozsahu.“
 - *NSS SR* [5Shk/3/2022](https://obcan.justice.sk/content/public/item/d0f84de0-720a-430e-902c-93ae5e9ea384) — 26. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Shk-3-2022.md)
   > „Podľa § 53 ods. 4 písm. d/ zákona č. 517/2007 Z. z. proti rozhodnutiu nie je prípustný rozklad. V zmysle dôvodovej správy proti rozhodnutiu nie je prípustný rozklad z dôvodu, že v určovacom konaní žalovaný nerozhoduje o právach, oprávnených záujmoch alebo povinnostiach fyzických osôb a právnických osôb v zmysle zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov.“
 
@@ -461,7 +461,7 @@ Toto rozsiahle ustanovenie otvára štvrtú, záverečnú časť zákona a zhrom
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [5Shk/1/2024](https://obcan.justice.sk/content/public/item/7887b3b3-838a-4d69-baba-ea636d5f629a) — 29. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Shk-1-2024.md)
-  > „Kasačný súd sa vzhľadom na znenie ustanovenia § 53 ods. 2 a § 58 ods. 5 zákona č. 517/2007 Z. z. … stotožňuje s názorom správneho súdu, že žalovaný nemohol postupovať ani podľa § 59 ods. 1 Správneho poriadku, podľa ktorého odvolací orgán preskúma napadnuté rozhodnutie v celom rozsahu.“
+  > „Kasačný súd sa vzhľadom na znenie ustanovenia § 53 ods. 2 a § 58 ods. 5 zákona č. 517/2007 Z. z. stotožňuje s názorom správneho súdu, že žalovaný nemohol postupovať ani podľa § 59 ods. 1 Správneho poriadku, podľa ktorého odvolací orgán preskúma napadnuté rozhodnutie v celom rozsahu.“
 
 ### § 59
 
